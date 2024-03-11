@@ -5,7 +5,7 @@ Shafa is a tool designed to revolutionize the way we approach our wardrobes by m
 In order to bring Shafa to life, we have chosen to implement a flexible yet methodical project management approach. The chosen strategy leverages agile methodologies, emphasizing iterative development, continuous feedback, and adaptation to change. 
 
 ### Sprints
-The project currently adopts sprints at one-week increments, with plans to transition to two-week increments in the future. Weekly capacity polls (each contributor's hourly commitment to the project) occur every Saturday to plan for the upcoming sprint. The PM conducts sprint planning every Sunday before the sprint starts, as well as a retrospective for the team members to reflect on what was accomplished during the past sprint and what could be improved for the next sprint.
+The project currently adopts sprints at one-week increments (starting on Tuesday of each week), with plans to transition to two-week increments in the future. Weekly capacity polls (each contributor's hourly commitment to the project) occur every Saturday to plan for the upcoming sprint. The PM conducts sprint planning every Sunday before the sprint starts, as well as a retrospective for the team members to reflect on what was accomplished during the past sprint and what could be improved for the next sprint.
 
 ### Asynchronous Standups
 Asynchronous standups take place on Thursdays and Saturdays, during which contributors provide the PM and the rest of the team with updates, including but not limited to:
